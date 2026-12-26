@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The developer layer&#x27;s comments · Enquiry Pending</title>
+<link rel="stylesheet" href="../style.css">
+</head><body><main>
+<nav><a href="../index.html#lean-dev">Back to its card</a></nav>
+<p class="soft">A reason to go › Lean comments</p>
+<h1>The developer layer's comments</h1>
+<ul class="eps"><li class="accepted">Played and accepted, 24 December 2026</li></ul>
+<p><strong>Goal:</strong> every script in <code>app/dev/</code>, <code>app/input/</code> and <code>app/game/</code> carries only the comments CONVENTIONS §2 allows.</p>
+<p><strong>Needs:</strong> nothing</p>
+<p><strong>Human check:</strong> deferred to <a class="ref" href="../episodes/carried-fixes.html">carried-fixes</a>. A change to comments alone shows nothing to a player or a developer.</p>
+<p><strong>Build:</strong> <a class="ref" href="../plan.html#lean-comments">lean-comments</a>' licence, over the 61 scripts in <code>app/dev/</code> and its folders, <code>app/input/</code> and <code>app/game/</code>, about 7,900 comment lines. <code>app/game/game.gd</code> alone holds about 1,600 of them. One known case is here: <code>app/dev/profile_instrument.gd</code>.</p>
+<p><strong>Done when:</strong></p>
+<ul><li>Every comment in the episode's scripts holds only what CONVENTIONS §2 allows: the authority, why not the obvious alternative, a contract another file relies on, or how an invariant is kept. None quotes the GDD, tells history, describes what another file does, restates the code or argues for a reading of the documents.</li><li><code>check.py --shot SHOT --comment-only</code> passes for every shot: no code changes, no file is added, deleted or renamed, and every slug and INV each script cited, it still cites.</li><li>No comment in the episode's scripts names a shot, a task, a <code>REVISIONS.md</code> entry or a document version.</li><li>Every slug and INV the episode's scripts cite resolves, per <code>lint_layers.py refs</code>.</li><li>The whole suite passes, and no test changes.</li><li><code>app/dev/profile_instrument.gd</code> says nothing of a live harness.</li></ul>
+<hr>
+<hr><nav><a href="lean-view.html">Before it: The view's comments</a><a href="carried-fixes.html">After it: Carried fixes</a></nav>
+</main></body></html>

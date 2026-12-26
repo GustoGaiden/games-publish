@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The extended conditions · Enquiry Pending</title>
+<link rel="stylesheet" href="../style.css">
+</head><body><main>
+<nav><a href="../index.html#vs-42">Back to its card</a></nav>
+<p class="soft">Not placed yet</p>
+<h1>The extended conditions</h1>
+<ul class="eps"><li class="written">Written, not challenged yet</li></ul>
+<p><strong>Goal:</strong> <code>sim/</code> answers the uncommon, long and complex cases that the core leaves out. It left Phase 1 when the designer judged the core analysis enough to tune on: the sensitivity the extended analysis gives is not yet needed.</p>
+<p><strong>Build:</strong></p>
+<ul><li><strong>Consists</strong>: a light, the reference and a long, heavy consist, named in <code>tuning/analysis.json</code>, each re-running the leash against the walk, the climbs, the run-ups and the stopping distances of <a class="ref" href="../episodes/vs-38.html">vs-38</a> to <a class="ref" href="../episodes/vs-40.html">vs-40</a>, blending included.</li><li><strong>The real range</strong>: full tenders run to the dregs and on to the reserve at notches 1, 2 and 3, simulated rather than estimated, with the stock bands' yields falling as they do; and the speed a train sustains on the reserve's yields alone.</li><li><strong>Length sweeps</strong>: climbs of grade 1 and grade 2, and crests, at a run of lengths, each reporting whether the band and the brake hold to the end.</li><li><strong>Edge running</strong>: reverse at its cap of 2; grade 3 and grade 4 descents held on three and four notches of brake.</li><li><strong>Disturbance deposits</strong>: notch 3 through each curve tier, reporting grate coal spilled and ash shaken out per minute and the leash it leaves.</li><li><strong>The settle check</strong>: every held condition reports whether it settled, and one that did not is a finding.</li></ul>
+<p><strong>Seed values</strong> — in <code>tuning/analysis.json</code>: the light consist, the engine block alone with no extra walk; the long consist, the engine block with an extra walk of 10 train-lengths and twice the slice consist's weight; the sweep lengths, 500, 1,000, 2,000 and 4,000 route units.</p>
+<p><strong>Not in this step:</strong> the sensitivity sweep, which is <a class="ref" href="../episodes/vs-43.html">vs-43</a>; drawing anything, which is <a class="ref" href="../episodes/vs-44.html">vs-44</a>.</p>
+<p><strong>Done when:</strong></p>
+<ul><li>The long consist's run-ups and stopping distances are longer than the reference's, and its leash against the walk is judged on its own walk.</li><li>The real range at notch 3 reaches the dregs and runs on into the reserve, and the train still moves there.</li><li>Each length sweep reports the first length at which the band or the brake fails to hold.</li><li>A held condition that cannot settle is reported unsettled and is not given a figure.</li></ul>
+<hr>
+<hr><nav><a href="arrival-diagnostic.html">Before it: The arrival diagnostic</a><a href="vs-43.html">After it: The sensitivity sweep</a></nav>
+</main></body></html>
