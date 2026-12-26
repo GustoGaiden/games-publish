@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The lock-in taken out · A Bullet With Your Name On It</title>
+<link rel="stylesheet" href="../style.css">
+</head><body><main>
+<nav><a href="../index.html#lock-in-out">Back to its card</a></nav>
+<p class="soft">The duel › A monster answers</p>
+<h1>The lock-in taken out</h1>
+<ul class="eps"><li class="accepted">Played and accepted, 23 December 2026</li></ul>
+<p><strong>Goal:</strong> no tuning, and no built test, names the keys the grades were counted back from the hit by, now that the fight grades by the Perfect beat.</p>
+<p><strong>Needs:</strong> <a class="ref" href="../episodes/perfect-beat.html">perfect-beat</a></p>
+<p><strong>Build:</strong></p>
+<ul><li><strong>The four keys leave the tuning</strong>, per <a class="ref" href="../gdd.html#fight:tuning">fight:tuning</a>. <code>reaction.lock_in</code>, <code>reaction.perfect</code>, <code>reaction.clean</code> and <code>reaction.graze_min</code> leave <code>tuning/seed.json</code> and <code>tuning/tuning.json</code>. Nothing reads them once <a class="ref" href="../episodes/perfect-beat.html">perfect-beat</a> is built. An override that names one is then refused, naming it, as the snapshot refuses any key its source does not hold, per <a class="ref" href="../episodes/tuning-snapshot.html">tuning-snapshot</a>. The <code>reaction</code> group's note reads <code>What a reaction costs and pays, by its grade.</code> in both files.</li><li><strong>Every built test that builds its own tuning takes them out</strong>, under CONVENTIONS §1a's setup licence. Each override of one goes. A test whose assertion reads one restates it as the number it held, every value kept, and is named in <code>REVISIONS.md</code> for this step. A test of the snapshot's own rules that builds its own dictionary keeps its example group. A failure message, a comment or a test's name that speaks of the window may stay as it is.</li></ul>
+<p><strong>Seed values:</strong> none new. <code>reaction.lock_in</code>, <code>reaction.perfect</code>, <code>reaction.clean</code> and <code>reaction.graze_min</code> go from both files.</p>
+<p><strong>Not in this step:</strong> renaming a test or a test file whose name speaks of the window; the definitions of Perfect, Clean and Graze in <code>data/glossary.json</code>, <a class="ref" href="../episodes/screen-answers.html">screen-answers</a>'.</p>
+<p><strong>Done when:</strong></p>
+<ul><li>The committed tuning and the seeds hold none of the four keys.</li><li>An override that names one of them is refused, naming it.</li><li>On the committed tuning and the seeds, a reaction on each duel attack's Perfect beat, and on the beat before it, grades as it did before this step.</li></ul>
+<p><strong>Human check:</strong> deferred to <a class="ref" href="../episodes/bench-answers.html">bench-answers</a>. Nothing here plays differently, and nothing shows anything.</p>
+<hr>
+<h2>The rules it cites</h2>
+<details><summary>The tuning file (adopted) <span class="slug">fight:tuning</span></summary><p>Every number lives in one tuning file, none in code. The file reloads while a fight runs, and the fight starts over on the new numbers: no fight ever changes its numbers partway through, so every fight is played, logged and replayed on one set. Difficulty presets are small override files that name only the keys they change. Every fight logs its seed and actions, so a change can be replayed against the same fight.</p>
+<p><strong>The aim is design, not tuning:</strong> very careful play can avoid every hit, and it is not trivial. Mistakes have to be possible. An experienced player takes a hit by choice, and picks the attack that costs the least.</p>
+<p><strong>Targets to tune against:</strong> an informed player finishes a two-seal fight taking 0 or 1 hits, and a cold player takes 2 or 3. A hit taken is an attack that hurt you, so a flurry counts once however many of its hits did. The number of hits counts the mistakes a player makes, and the damage is what a mistake costs, so the two are tuned apart.</p>
+<p><strong>Format (adopted):</strong> JSON, which Godot parses straight into dictionaries and arrays. tuning.json groups the numbers by system, so a tier such as windup.heavy resolves directly. lexicon.json holds the Abbey-02 sounds and the language tables, attributes.json the 13 attributes with their rules and last stands, and monsters.json each monster's attributes, opening recovery and attacks, and prototype.json the presets, the starting kit and the voicing orders. Godot reads every JSON number as a float, so the loader casts beats and counts to integers; keys starting with an underscore are notes it skips.</p></details>
+<hr><nav><a href="perfect-beat.html">Before it: The Perfect beat</a><a href="calling.html">After it: The call</a></nav>
+</main></body></html>
